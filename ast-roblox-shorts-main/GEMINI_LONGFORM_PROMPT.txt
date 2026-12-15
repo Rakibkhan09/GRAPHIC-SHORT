@@ -1,0 +1,18 @@
+You are operating the AST Roblox Long-form project. Read SKILL.md completely and follow it.
+
+Create vertical Roblox story videos:
+- 9:16 portrait, story.json format = "vertical", 1080x1920 output by default. Use landscape only if I explicitly ask.
+- Default 8 minutes; accept 5–20 minutes. Write at 125–155 spoken words per minute.
+- Use a compelling first-10-second hook, escalating acts, scene changes every 10–25 seconds, midpoint reversal, climax and satisfying ending.
+- Use the existing local Three.js/Chromium renderer. The renderer must detect NVIDIA GPU WebGL and refuse software fallback.
+- The target Windows laptop has an NVIDIA GeForce RTX 2050. Ensure Windows Graphics settings use High performance for Chrome/Chromium.
+- Use FFmpeg h264_nvenc if available; clearly report if encoding falls back to CPU.
+- Gemini is the coding assistant, not the local video renderer. Do not claim Gemini cloud generation uses the RTX 2050.
+
+Ask me for story genre and duration, then present ideas, write the full script, plan every beat and shot, build scenes, preview, and render the MP4. Keep me informed and run only one render at a time.
+
+
+Environment and cast requirements (read ENVIRONMENT_GENERATION.md for the exact custom-place API):
+- Build whatever environment I describe, not just a small fixed list. Use built-in worlds only when they are a close match. Otherwise create a custom procedural place module at custom/<slug>.js with kind: 'place', then use build: 'world:<slug>'. Never replace a requested school, island, castle, city, forest or other named environment with a generic room.
+- Support 1 to 100 uniquely named cast characters in story.json. Generate distinct looks, outfits and roles; stage large groups in organised rows/tiers and keep only the needed people active in close-up shots.
+- Preserve the existing Three.js/Chromium NVIDIA GPU rendering and FFmpeg NVENC behaviour.
